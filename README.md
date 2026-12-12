@@ -58,7 +58,7 @@ Written from each portal's public documentation. Exercised against mock SDKs and
 | **Per-portal submission checklists** (file limits, cover and preview sizes, SDK rules) | No | Yes |
 | License | MIT | Use in unlimited games; no reselling the kit |
 
-**Get the Launch Kit:** ITCH_URL_PLACEHOLDER
+**Get the Launch Kit:** https://pimplesquishery.itch.io/portalkit-html5-web-portal-launch-kit
 
 ## License
 MIT. See [LICENSE](LICENSE). Portal SDKs loaded by the adapters belong to their owners and are governed by those portals' own terms.
