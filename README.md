@@ -58,7 +58,13 @@ Written from each portal's public documentation. Exercised against mock SDKs and
 | **Per-portal submission checklists** (file limits, cover and preview sizes, SDK rules) | No | Yes |
 | License | MIT | Use in unlimited games; no reselling the kit |
 
-**Get the Launch Kit:** https://pimplesquishery.itch.io/portalkit-html5-web-portal-launch-kit
+**Get the Launch Kit:** https://pimplesquishery.itch.io/portalkit-html5-web-portal-launch-kit — **30% off ($10.49) through Jan 5, 2027** in the Winter Sale.
+
+### More HTML5 packs from pimplesquishery
+- **[Winter Sale 2026 3-Pack Bundle ($24.99, save 37% off $39.97)](https://itch.io/s/238606/winter-sale-2026):** PortalKit + Satisfying Fidget Game Template + Cartoon Juicy SFX & UI Pack (through Jan 5, 2027).
+- **[Satisfying Fidget Game Template ($10.49 in sale)](https://pimplesquishery.itch.io/satisfying-fidget-game-template-html5-canvas-starter):** zero-dependency HTML5 Canvas starter with 3 playable touch mini-games, iOS-safe audio, haptics, daily levels, coins and a shop.
+- **[Cartoon Juicy SFX + UI Pack ($6.99 in sale)](https://pimplesquishery.itch.io/cartoon-juicy-sfx-ui-pack-58-sounds-46-icons):** 58 original sounds (WAV + OGG) and 46 matching UI icons (SVG + PNG).
+- **[Free CC0 Mini Sampler](https://pimplesquishery.itch.io/cartoon-juicy-sfx-ui-mini-sampler-free):** 6 sounds + 6 icons free under CC0 to test the quality first.
 
 ## License
 MIT. See [LICENSE](LICENSE). Portal SDKs loaded by the adapters belong to their owners and are governed by those portals' own terms.
